@@ -1,0 +1,81 @@
+{
+  "commit": "473da35e741c2e6e05958d2c043b7d9b6dd2fa3d",
+  "dependencies": {},
+  "dirty": false,
+  "entries": {
+    "order": {
+      "api": {
+        "entry": -1,
+        "functions": 2,
+        "modules": [
+          {
+            "exports": [
+              {
+                "name": "orderedIndices",
+                "type": "(arg0: Array<string>) => Array<number>"
+              }
+            ],
+            "id": "order.ts"
+          }
+        ],
+        "services": [],
+        "view": -1
+      },
+      "file": "order.zx",
+      "interface": "order.zx.d.ts",
+      "interface_sha256": "426a2a42c2d93ea6f2e0012371f360e93b259d5b36cec7901825a382dc536d41",
+      "kind": "library",
+      "sha256": "1c878486ce4119a2d07cad6547876582ec23c0e03723aae2b1d08da5054220ad",
+      "source": "order.ts"
+    },
+    "records": {
+      "api": {
+        "entry": -1,
+        "functions": 6,
+        "modules": [
+          {
+            "exports": [
+              {
+                "name": "metaSet",
+                "type": "(arg0: string, arg1: number, arg2: number) => string"
+              },
+              {
+                "name": "metaGet",
+                "type": "(arg0: string, arg1: number) => number"
+              },
+              {
+                "name": "recordSet",
+                "type": "(arg0: string, arg1: number, arg2: number) => string"
+              },
+              {
+                "name": "recordGet",
+                "type": "(arg0: string, arg1: number) => number"
+              },
+              {
+                "name": "unsignedInteger",
+                "type": "(arg0: string) => number"
+              }
+            ],
+            "id": "records.ts"
+          }
+        ],
+        "services": [],
+        "view": -1
+      },
+      "file": "records.zx",
+      "interface": "records.zx.d.ts",
+      "interface_sha256": "7110522200340e0bb8ab64dc2b1b3a6631b2b46c9377d42989bad08c7d873d15",
+      "kind": "library",
+      "sha256": "c2b9e8afc4a6da286b1267aa34e641edc1cda2bb1badf4f828a24eaaf6d1cd65",
+      "source": "records.ts"
+    }
+  },
+  "format": 1,
+  "name": "ziran/records",
+  "toolchain": {
+    "commit": "729d38c37d32d2508a46aa01551d04629ce0c31f",
+    "compiler_sha256": "9e5a987985393a644c3b7581817c11b4aa3708e283c6c0fe6d95170ae169230a",
+    "repository": "ziran/tao",
+    "ziran_sha256": "840363c61122ea2f83415205eb6d8d645bb4adc4c9b4e738528b6a0136156308"
+  }
+}
