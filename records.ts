@@ -1,4 +1,4 @@
-import { native } from "ziran/host";
+import { native } from "ziran";
 
 // Shared codecs for day:count records and comma-separated numeric metadata.
 export const unsignedInteger: (text: string) => number = native(

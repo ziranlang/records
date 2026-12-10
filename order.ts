@@ -1,4 +1,4 @@
-import { native } from "ziran/host";
+import { native } from "ziran";
 
 // Stable lexicographic ordering without mutating keys or requiring a comparator
 // callback. Return positions so callers can order any row type with the same keys.
