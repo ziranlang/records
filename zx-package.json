@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "ziran/records",
-  "description": "Generic Tao records module for portable ZX applications.",
+  "description": "Ordered records and day-by-day values stored as text.",
   "entries": {
     "order": {
       "source": "order.ts",
