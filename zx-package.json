@@ -11,8 +11,5 @@
       "source": "records.ts",
       "kind": "library"
     }
-  },
-  "hosts": {
-    "native": "native.json"
   }
 }

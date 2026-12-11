@@ -1,4 +1,0 @@
-{
-  "register": "zx_records_register",
-  "sources": ["native.c"]
-}
