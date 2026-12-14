@@ -1,6 +1,7 @@
 {
   "format": 1,
   "name": "ziran/records",
+  "license": "BSD-3-Clause",
   "description": "Ordered records and day-by-day values stored as text.",
   "entries": {
     "order": {
@@ -11,5 +12,6 @@
       "source": "records.ts",
       "kind": "library"
     }
-  }
+  },
+  "assets": ["LICENSE"]
 }
