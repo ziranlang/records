@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "imageFormat": "ZX04",
+  "imageFormat": "ZX01",
   "name": "ziran/records",
   "license": "BSD-3-Clause",
   "description": "Ordered records, stable row ordering and keyed storage with cached integer hashes.",
