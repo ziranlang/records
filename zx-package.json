@@ -3,7 +3,7 @@
   "imageFormat": "ZX04",
   "name": "ziran/records",
   "license": "BSD-3-Clause",
-  "description": "Ordered records and day-by-day values stored as text.",
+  "description": "Ordered records, stable row ordering and keyed storage with cached integer hashes.",
   "entries": {
     "order": {
       "source": "order.ts",
@@ -12,7 +12,19 @@
     "records": {
       "source": "records.ts",
       "kind": "library"
+    },
+    "keymap": {
+      "source": "keymap.c",
+      "kind": "library"
     }
   },
-  "assets": ["LICENSE"]
+  "assets": [
+    "LICENSE",
+    "KEYMAP.md"
+  ],
+  "hosts": {
+    "include": [
+      "keymap.h"
+    ]
+  }
 }
