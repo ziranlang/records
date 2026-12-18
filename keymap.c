@@ -50,17 +50,13 @@ static Value size(Value context, Value args) {
 }
 
 static void zx_module_init(void) {
-  zxv_type_source(
-      "export interface Lookup { readonly found:boolean; readonly key:any; readonly "
-      "value:any; } export interface KeyMap { readonly size:number; }");
   zxv_export(
-      "create", zxv_bind(create, zx_null()),
-      "(hash:(key:any)=>number|bigint,equal:(stored:any,key:any)=>boolean)=>KeyMap");
-  zxv_export("lookup", zxv_bind(lookup, zx_null()), "(map:KeyMap,key:any)=>Lookup");
-  zxv_export("put", zxv_bind(put, zx_null()), "(map:KeyMap,key:any,value:any)=>Lookup");
-  zxv_export("erase", zxv_bind(erase, zx_null()), "(map:KeyMap,key:any)=>Lookup");
-  zxv_export("clear", zxv_bind(clear, zx_null()), "(map:KeyMap)=>void");
-  zxv_export("copy", zxv_bind(copy, zx_null()), "(map:KeyMap)=>KeyMap");
-  zxv_export("entries", zxv_bind(entries, zx_null()), "(map:KeyMap)=>any[][]");
-  zxv_export("size", zxv_bind(size, zx_null()), "(map:KeyMap)=>number");
+      "create", zxv_bind(create, zx_null()));
+  zxv_export("lookup", zxv_bind(lookup, zx_null()));
+  zxv_export("put", zxv_bind(put, zx_null()));
+  zxv_export("erase", zxv_bind(erase, zx_null()));
+  zxv_export("clear", zxv_bind(clear, zx_null()));
+  zxv_export("copy", zxv_bind(copy, zx_null()));
+  zxv_export("entries", zxv_bind(entries, zx_null()));
+  zxv_export("size", zxv_bind(size, zx_null()));
 }
