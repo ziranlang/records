@@ -1,16 +1,29 @@
 // Generated from the ZX01 image descriptor table.
-export declare function size(...args: any[]): any;
+export interface KeyMap {
+  readonly size: number;
+}
 
-export declare function entries(...args: any[]): any;
+export interface Lookup {
+  readonly found: boolean;
+  readonly key: any;
+  readonly value: any;
+}
 
-export declare function copy(...args: any[]): any;
+export declare function size(arg0: KeyMap): number;
 
-export declare function clear(...args: any[]): any;
+export declare function entries(arg0: KeyMap): any[][];
 
-export declare function erase(...args: any[]): any;
+export declare function copy(arg0: KeyMap): KeyMap;
 
-export declare function put(...args: any[]): any;
+export declare function clear(arg0: KeyMap): void;
 
-export declare function lookup(...args: any[]): any;
+export declare function erase(arg0: KeyMap, arg1: any): Lookup;
 
-export declare function create(...args: any[]): any;
+export declare function put(arg0: KeyMap, arg1: any, arg2: any): Lookup;
+
+export declare function lookup(arg0: KeyMap, arg1: any): Lookup;
+
+export declare function create(
+  arg0: (arg0: any) => number | bigint,
+  arg1: (arg0: any, arg1: any) => boolean
+): KeyMap;
