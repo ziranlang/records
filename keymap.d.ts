@@ -11,6 +11,12 @@ export interface Lookup {
 
 export declare function size(arg0: KeyMap): number;
 
+export declare function recentSlots(
+  arg0: number[],
+  arg1: number,
+  arg2: number
+): number[] | null;
+
 export declare function entries(arg0: KeyMap): any[][];
 
 export declare function copy(arg0: KeyMap): KeyMap;

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Track stable cache slots in most-recently-used order with `recentSlots`.
+
 - Restore the TypeScript types of `records/keymap`.
 - Declare BSD-3-Clause in the package manifest and include the license in the package.
 

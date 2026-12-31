@@ -27,3 +27,20 @@ existing ZX value and callback APIs and requires no host provider.
 Consumers exercise the generic entry from six frontends and the shared header
 from the Python dictionary adapter. Those checks establish their explicit
 operations, not arbitrary foreign map or full language conformance.
+
+## Bounded cache order
+
+`recentSlots(order, capacity, slot)` returns a new array ordered most recent
+first. Start with `[]`. Pass a live slot to promote it or `-1` for a miss.
+On a miss, store the new record in the returned first slot. It is the next
+unused slot or, at capacity, the least recently used slot. A valid order is a
+permutation of `0` through `length - 1`. Invalid orders, unknown hits and
+capacities outside the integer range 1 through 2147483647 return null.
+
+Native clients use `lru.h` with caller-owned storage. It moves only slot
+numbers, takes linear time in the number of live entries and allocates nothing.
+This lets a catalog or a page cache retain its own keys, values and lifetimes.
+Ziran's `python-itertools` cache moves Python keys and values in its store.
+The MIT-licensed Rust `lru` 0.18.2 uses a hash map and linked nodes. Both were
+checked for promotion and eviction semantics. This independent C99 routine
+keeps the order separate from either runtime and suits small fixed caches.

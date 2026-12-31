@@ -24,7 +24,8 @@
   ],
   "hosts": {
     "include": [
-      "keymap.h"
+      "keymap.h",
+      "lru.h"
     ]
   }
 }
